@@ -10,10 +10,10 @@
 * [AWS Sagemaker](#aws-sagemaker)
 
 [Check Model Performance](#check-model-performance)
-[Randomized Significance Checks](-randomized-significance-checks)
-* [Random Portfolios](-random-portfolios)
-* [Monte Carlo Check](-monte-carlo-check)
-* [Whites Reality Checks](-whites-reality-check)
+[Randomized Significance Checks](#randomized-significance-checks)
+* [Random Portfolios](#random-portfolios)
+* [Monte Carlo Check](#monte-carlo-check)
+* [Whites Reality Checks](#whites-reality-check)
 
 [Machine Learning Model Performance Statistics](-machine-learning-model-performance-statistics)
 
