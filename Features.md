@@ -21,7 +21,7 @@ https://github.com/ari99/algorithmic_trading/tree/main/3_make_model/rnn/3_create
 
 ### Check Model Performance 
 
-Uses backtest verification techniques such as Whites Reality Check and Monte Carlo to test the statistical significance of the backtest result.
+Uses backtest verification techniques such as Whites Reality Check and Monte Carlo to test the statistical significance of the backtest result. Generates thousands of backtests using VectorBT.
 
 https://github.com/ari99/algorithmic_trading/tree/main/4_test_model
 
