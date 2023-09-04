@@ -15,7 +15,13 @@
 * [Monte Carlo Check](#monte-carlo-check)
 * [Whites Reality Checks](#whites-reality-check)
 
-[Machine Learning Model Performance Statistics](-machine-learning-model-performance-statistics)
+[Machine Learning Model Performance Statistics](#machine-learning-model-performance-statistics)
+* [Machine learning Statistics](#machine-learning-statistics)
+* [Visualize model](#visualize-model)
+
+
+[Backtest Performance Statistics](#backtest-performance-statistics)
+
 
 # Features
 
@@ -108,7 +114,7 @@ https://github.com/ari99/algorithmic_trading/blob/main/5_model_ml_stats/visualiz
 ![model_plot copy](https://github.com/ari99/algorithmic_trading/assets/20653996/d0f6042e-6a37-4226-972b-6c6aab109b34)
 
 
-## Check Backtest Performance Statistics
+## Backtest Performance Statistics
 
 https://github.com/ari99/algorithmic_trading/tree/main/6_model_bt_stats
 
