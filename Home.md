@@ -1,6 +1,8 @@
 Complete algorithmic trading project using machine learning.
 
-Demonstrates downloading the historical data, feature engineering, building the model, verifying the performance of the model, and using the model to place trades in a paper trading account. Uses:
+Demonstrates downloading the historical data, feature engineering, building the model, verifying the performance of the model, and using the model to place trades in a paper trading account.
+
+Uses:
 
 ```Python
 Tensorflow
