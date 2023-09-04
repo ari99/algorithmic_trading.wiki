@@ -34,6 +34,6 @@ https://github.com/ari99/algorithmic_trading/tree/main/5_model_ml_stats
 
 https://github.com/ari99/algorithmic_trading/tree/main/6_model_bt_stats
 
-### A process to paper trade using Alpaca
+### Paper trade using Alpaca
 
 https://github.com/ari99/algorithmic_trading/tree/main/4_test_model/paper
