@@ -12,4 +12,4 @@ Alpaca
 AWS Sagemaker
 ```
 
-**See Features page. **
+**See Features page.**
